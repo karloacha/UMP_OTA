@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ump-pump-controller",
   "hardware": "level-monitor-reva",
-  "version": "0.1.2",
-  "build": 3,
+  "version": "0.1.3",
+  "build": 4,
   "url": "https://raw.githubusercontent.com/karloacha/UMP_OTA/main/pump-controller/firmware.bin",
-  "size": 1149021,
-  "sha256": "c41b4b40503d364032e12d736314698a6e80172eee021b9739029eee35ad6428"
+  "size": 1083152,
+  "sha256": "a43ab10b6388625154445bb44567cd004486921e36d74a5ff4bf49bb2de09830"
 }
